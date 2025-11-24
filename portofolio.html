@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Salsabila Siti Nur Aini</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+
+    <!-- Social Sidebar -->
+   <div class="social-sidebar">
+        <a href="https://www.instagram.com/salsabilasna_" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="https://linkedin.com/in/salsabilasitinuraini" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:salsabilasitinuraini@mail.ugm.ac.id" class="social-icon"><i class="fas fa-envelope"></i></a>
+        <a href="https://wa.me/6285228658241" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://github.com/salsabilasitinuraini" class="social-icon"><i class="fab fa-github"></i></a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="portfolio-hero">
+        <div class="stars" id="stars"></div>
+        <div class="portfolio-subtitle">My Work Collection</div>
+        <h1 class="portfolio-title">GIS Projects Portfolio</h1>
+        <p class="portfolio-description">
+            Explore my collection of GIS projects ranging from spatial analysis, mapping, 
+            and user-friendly experiences using various GIS technologies.
+        </p>
+
+        <!-- Filter Buttons -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-th"></i> All Projects
+            </button>
+            <button class="filter-btn" data-filter="analyst">
+                <i class="fas fa-map"></i> GIS Analyst
+            </button>
+            <button class="filter-btn" data-filter="developer">
+                <i class="fas fa-laptop-code"></i> GIS Developer
+            </button>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-container">
+        <div class="portfolio-grid">
+            <!-- Project 1: RDTR Mapping -->
+            <div class="portfolio-card" data-category="analyst">
+                <div class="card-image">
+                    <div class="card-badge">
+                        <i class="fas fa-map"></i> GIS Analyst
+                    </div>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/00d9ff?text=RDTR+Mapping" alt="RDTR Mapping">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">RDTR Mapping</h3>
+                    <p class="card-description">
+                        Created base maps and thematic layers for the Detailed Spatial Plan (RDTR) of IKK Lubuk Tarok, 
+                        Sijunjung Regency, during an internship at the Ministry of ATR/BPN.
+                    </p>
+                    <div class="card-features">
+                        <div class="features-title">Key Features:</div>
+                        <ul class="features-list">
+                            <li>Base map revision and digitization</li>
+                            <li>Land use and spatial pattern analysis</li>
+                            <li>RDTR document drafting (2024-2044)</li>
+                        </ul>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">ArcGIS</span>
+                        <span class="tag">QGIS</span>
+                        <span class="tag">Microsoft Word</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Environmental Analysis -->
+            <div class="portfolio-card" data-category="analyst">
+                <div class="card-image">
+                    <div class="card-badge">
+                        <i class="fas fa-map"></i> GIS Analyst
+                    </div>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/00d9ff?text=Environmental+Analysis" alt="Environmental Analysis">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Environmental and Land Cover Analysis</h3>
+                    <p class="card-description">
+                        Performed multi-platform spatial analysis using ArcGIS, ENVI, and Google Earth Engine. 
+                        Project outputs include NDVI classification, land cover change detection, and urban expansion modeling.
+                    </p>
+                    <div class="card-features">
+                        <div class="features-title">Key Features:</div>
+                        <ul class="features-list">
+                            <li>NDVI and LULC classification</li>
+                            <li>Change detection using multi-temporal imagery</li>
+                            <li>Cloud-based analysis with GEE JavaScript API</li>
+                        </ul>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">ArcGIS</span>
+                        <span class="tag">ENVI</span>
+                        <span class="tag">Google Earth Engine</span>
+                        <span class="tag">SAGA GIS</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Album Peta -->
+            <div class="portfolio-card" data-category="analyst">
+                <div class="card-image">
+                    <div class="card-badge">
+                        <i class="fas fa-map"></i> GIS Analyst
+                    </div>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/00d9ff?text=Album+Peta" alt="Album Peta">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Album Map Generation</h3>
+                    <p class="card-description">
+                        Designed and compiled a comprehensive thematic map album covering topography, land use, 
+                        accessibility, and public facilities in Pajangan District, Bantul Regency.
+                    </p>
+                    <div class="card-features">
+                        <div class="features-title">Key Features:</div>
+                        <ul class="features-list">
+                            <li>Topographic and land use mapping</li>
+                            <li>Printed & digital album output</li>
+                            <li>Multi-page map layout design</li>
+                        </ul>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">ArcGIS</span>
+                        <span class="tag">RBI Map</span>
+                        <span class="tag">BPS Data</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: PDAM Digitization -->
+            <div class="portfolio-card" data-category="analyst">
+                <div class="card-image">
+                    <div class="card-badge">
+                        <i class="fas fa-map"></i> GIS Analyst
+                    </div>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/00d9ff?text=PDAM+Digitization" alt="PDAM Digitization">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">PDAM Network Digitization</h3>
+                    <p class="card-description">
+                        Digitized 32,852 water connection points across 15 sub-districts in Temanggung Regency 
+                        during internship at BAPPEDA, creating comprehensive thematic maps.
+                    </p>
+                    <div class="card-features">
+                        <div class="features-title">Key Features:</div>
+                        <ul class="features-list">
+                            <li>Large-scale point digitization</li>
+                            <li>Thematic map visualization</li>
+                            <li>Infrastructure data management</li>
+                        </ul>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">ArcGIS Desktop</span>
+                        <span class="tag">Spatial Analysis</span>
+                        <span class="tag">Data Visualization</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5: PKL Magelang -->
+            <div class="portfolio-card" data-category="analyst">
+                <div class="card-image">
+                    <div class="card-badge">
+                        <i class="fas fa-map"></i> GIS Analyst
+                    </div>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/00d9ff?text=PKL+Magelang" alt="PKL Magelang">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Field Work Project - Kasuran Village</h3>
+                    <p class="card-description">
+                        Conducted comprehensive field surveys in Kasuran Village, Magelang, including GNSS boundary 
+                        measurements, primary data acquisition, and UMKM potential analysis for spatial planning.
+                    </p>
+                    <div class="card-features">
+                        <div class="features-title">Key Features:</div>
+                        <ul class="features-list">
+                            <li>GNSS boundary measurement & field survey</li>
+                            <li>Large-scale map production</li>
+                            <li>Interactive StoryMap (WebGIS) development</li>
+                        </ul>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">GNSS</span>
+                        <span class="tag">Field Survey</span>
+                        <span class="tag">ArcGIS</span>
+                        <span class="tag">StoryMap</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6: WebGIS StoryMap -->
+            <div class="portfolio-card" data-category="developer">
+                <div class="card-image">
+                    <div class="card-badge">
+                        <i class="fas fa-laptop-code"></i> GIS Developer
+                    </div>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/00d9ff?text=WebGIS+StoryMap" alt="WebGIS StoryMap">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Interactive WebGIS StoryMap</h3>
+                    <p class="card-description">
+                        Developed interactive StoryMap web application showcasing spatial data and village information 
+                        for community engagement and data visualization.
+                    </p>
+                    <div class="card-features">
+                        <div class="features-title">Key Features:</div>
+                        <ul class="features-list">
+                            <li>Interactive web mapping</li>
+                            <li>Story-based data presentation</li>
+                            <li>Responsive design</li>
+                        </ul>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">WebGIS</span>
+                        <span class="tag">StoryMap</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 7: Remote Sensing -->
+            <div class="portfolio-card" data-category="analyst">
+                <div class="card-image">
+                    <div class="card-badge">
+                        <i class="fas fa-map"></i> GIS Analyst
+                    </div>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/00d9ff?text=Remote+Sensing" alt="Remote Sensing">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Remote Sensing Analysis</h3>
+                    <p class="card-description">
+                        Applied remote sensing techniques for land cover classification, vegetation analysis, 
+                        and environmental monitoring using satellite imagery.
+                    </p>
+                    <div class="card-features">
+                        <div class="features-title">Key Features:</div>
+                        <ul class="features-list">
+                            <li>Satellite image processing</li>
+                            <li>Supervised classification</li>
+                            <li>Vegetation index analysis</li>
+                        </ul>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">ENVI</span>
+                        <span class="tag">Sentinel-2</span>
+                        <span class="tag">NDVI</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 8: Spatial Database -->
+            <div class="portfolio-card" data-category="developer">
+                <div class="card-image">
+                    <div class="card-badge">
+                        <i class="fas fa-laptop-code"></i> GIS Developer
+                    </div>
+                    <img src="https://via.placeholder.com/400x250/1a1a1a/00d9ff?text=Spatial+Database" alt="Spatial Database">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Spatial Database Management</h3>
+                    <p class="card-description">
+                        Designed and implemented spatial database systems for efficient storage, retrieval, 
+                        and analysis of geographic information.
+                    </p>
+                    <div class="card-features">
+                        <div class="features-title">Key Features:</div>
+                        <ul class="features-list">
+                            <li>Database design and optimization</li>
+                            <li>Spatial query implementation</li>
+                            <li>Data integration</li>
+                        </ul>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">PostGIS</span>
+                        <span class="tag">SQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-placeholder').innerHTML = data;
+            });
+
+        // Generate stars
+        const starsContainer = document.getElementById('stars');
+        for (let i = 0; i < 100; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 3 + 's';
+            starsContainer.appendChild(star);
+        }
+
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioCards = document.querySelectorAll('.portfolio-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                portfolioCards.forEach(card => {
+                    if (filter === 'all') {
+                        card.style.display = 'block';
+                    } else {
+                        if (card.getAttribute('data-category') === filter) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

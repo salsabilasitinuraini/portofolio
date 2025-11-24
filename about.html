@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salsabila Siti Nur Aini - GIS Specialist</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+       /* Tambahkan atau ubah CSS ini di bagian <style> */
+
+/* Hero Section Override for About Page */
+section.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 50vh; /* UBAH INI - dari 100vh menjadi 50vh atau lebih kecil */
+    padding: 100px 50px 30px; /* UBAH INI - kurangi padding bawah */
+}
+
+.hero-content {
+    padding-left: 0;
+    max-width: 800px;
+    z-index: 2;
+    margin-bottom: 0; /* TAMBAHKAN INI */
+}
+
+/* About Section dengan jarak lebih dekat */
+.about-section {
+    max-width: 1400px;
+    margin: 20px auto; /* UBAH INI - kurangi margin top dari 80px ke 20px */
+    padding: 0 50px;
+}
+
+        .about-container {
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 20px;
+            padding: 50px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 0, 127, 0.2);
+        }
+
+        .about-title {
+            color: #ff007f;
+            font-size: 18px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 0;
+            margin-bottom: 50px;
+            border-bottom: 2px solid rgba(255, 0, 127, 0.2);
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 15px 30px;
+            background: transparent;
+            border: none;
+            color: #ddd;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border-bottom: 3px solid transparent;
+            position: relative;
+            bottom: -2px;
+        }
+
+        .tab-btn.active {
+            color: #ffffff;
+            background: #ff007f;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .tab-btn:hover {
+            color: #ff007f;
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .skill-card {
+            background: rgba(0, 0, 0, 0.15);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 0, 127, 0.2);
+            transition: all 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+            border-color: #ff007f;
+            box-shadow: 0 10px 30px rgba(255, 0, 127, 0.2);
+        }
+
+        .skill-title {
+            color: #ff007f;
+            font-size: 24px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .skill-description {
+            color: #ddd;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Experience Timeline */
+        .timeline {
+            position: relative;
+            padding-left: 50px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #ff007f, transparent);
+        }
+
+        .timeline-item {
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -55px;
+            top: 0;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ff007f;
+            box-shadow: 0 0 0 4px rgba(255, 0, 127, 0.2);
+        }
+
+        .timeline-title {
+            color: #ff007f;
+            font-size: 20px;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .timeline-subtitle {
+            color: #ddd;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .timeline-date {
+            color: #ff8da1;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .timeline-description {
+            color: #ddd;
+            line-height: 1.6;
+        }
+
+        .timeline-description li {
+            margin-bottom: 8px;
+        }
+
+        /* Education Section */
+        .education-card {
+            background: rgba(255, 0, 127, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #ff007f;
+        }
+
+        .education-title {
+            color: #ff007f;
+            font-size: 24px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .education-subtitle {
+            color: #ffffff;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .education-date {
+            color: #ddd;
+            font-size: 16px;
+        }
+
+        /* Interest Section */
+        .interest-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .interest-card {
+            background: rgba(0, 0, 0, 0.15);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 0, 127, 0.2);
+            transition: all 0.3s;
+            text-align: left;
+        }
+
+        .interest-card:hover {
+            transform: translateY(-10px);
+            border-color: #ff007f;
+            box-shadow: 0 10px 30px rgba(255, 0, 127, 0.2);
+        }
+
+        .interest-title {
+            color: #ff007f;
+            font-size: 22px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .interest-description {
+            color: #ddd;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Floating Elements from user's code */
+        .floating-element {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.1;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-1 {
+            width: 300px;
+            height: 300px;
+            background: #ff007f;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .floating-2 {
+            width: 200px;
+            height: 200px;
+            background: #ff8da1;
+            bottom: 20%;
+            right: 15%;
+            animation-delay: 2s;
+        }
+
+        .floating-3 {
+            width: 150px;
+            height: 150px;
+            background: #ff007f;
+            bottom: 30%;
+            left: 20%;
+            animation-delay: 4s;
+        }
+
+        /* Social Icons */
+        .social-links {
+            position: fixed;
+            left: 30px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            z-index: 100;
+        }
+
+        .social-links a {
+            color: #ff007f;
+            font-size: 24px;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            transform: scale(1.2);
+            color: #ffffff;
+        }
+
+        /* Hero section adjustments for about page */
+        .hero-subtitle {
+            color: #ff007f;
+            font-size: 18px;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+
+
+        /* Animations */
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-30px) rotate(180deg);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .about-container {
+                padding: 30px 20px;
+            }
+
+            .tabs {
+                flex-direction: column;
+            }
+
+            .tab-btn {
+                border-bottom: none;
+                border-left: 3px solid transparent;
+            }
+
+            .tab-btn.active {
+                border-left-color: #ff007f;
+                border-radius: 8px 0 0 8px;
+            }
+
+            .timeline {
+                padding-left: 30px;
+            }
+
+            .social-links {
+                left: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+
+    <div class="social-sidebar">
+              <a href="https://www.instagram.com/salsabilasna_" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="https://linkedin.com/in/salsabilasitinuraini" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:salsabilasitinuraini@mail.ugm.ac.id" class="social-icon"><i class="fas fa-envelope"></i></a>
+        <a href="https://wa.me/6285228658241" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://github.com/salsabilasitinuraini" class="social-icon"><i class="fab fa-github"></i></a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="floating-element floating-1"></div>
+        <div class="floating-element floating-2"></div>
+        <div class="floating-element floating-3"></div>
+        
+        <div class="hero-content">
+            <div class="hero-subtitle">Geographic Information System Specialist</div>
+            <h1 class="hero-title">
+                GIS Analyst &<br>
+                Spatial Data Expert
+            </h1>
+        
+
+        </div>
+    </section>
+
+    <!-- About Section with Tabs -->
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <div class="about-title">About Me</div>
+            
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab(event, 'skill')">Skill</button>
+                <button class="tab-btn" onclick="openTab(event, 'experience')">Experience</button>
+                <button class="tab-btn" onclick="openTab(event, 'education')">Education</button>
+                <button class="tab-btn" onclick="openTab(event, 'interest')">Interest</button>
+            </div>
+
+            <!-- Skill Tab -->
+            <div id="skill" class="tab-content active">
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-title">GIS Software Mastery</div>
+                        <div class="skill-description">
+                            Menguasai ArcGIS Pro, QGIS, dan Google Earth Engine untuk analisis dan visualisasi data spasial yang kompleks.
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-title">Spatial Data Analysis</div>
+                        <div class="skill-description">
+                            Terampil dalam analisis spasial, pengolahan data primer dan sekunder, serta pembuatan peta tematik skala besar.
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-title">Programming Skills</div>
+                        <div class="skill-description">
+                            Berpengalaman sebagai asisten praktikum pemrograman komputer, membimbing konsep variabel, percabangan, dan perulangan.
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-title">Team Collaboration</div>
+                        <div class="skill-description">
+                            Kemampuan kerja sama tim yang kuat melalui berbagai pengalaman organisasi dan kepanitiaan di tingkat universitas.
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-title">Data Visualization</div>
+                        <div class="skill-description">
+                            Mahir dalam memvisualisasikan data spasial, membuat StoryMap interaktif (WebGIS), dan peta tematik untuk berbagai sektor.
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-title">Field Survey & GNSS</div>
+                        <div class="skill-description">
+                            Berpengalaman dalam survei lapangan, pengukuran batas dengan GNSS, dan akuisisi data spasial dari sumber primer.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience Tab -->
+            <div id="experience" class="tab-content">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-title">Asisten Praktikum Pemrograman Komputer</div>
+                        <div class="timeline-subtitle">Program Studi Sistem Informasi Geografis, UGM</div>
+                        <div class="timeline-date">Agustus 2025 – Sekarang</div>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Mendampingi mahasiswa selama sesi praktikum pemrograman dasar</li>
+                                <li>Membimbing pemahaman konsep dasar seperti variabel, percabangan, dan perulangan</li>
+                                <li>Melakukan demonstrasi praktikum dan memberi arahan teknis</li>
+                                <li>Mengoreksi tugas serta memberikan feedback</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-title">Praktik Kerja Lapangan 2</div>
+                        <div class="timeline-subtitle">Dusun Kasuran, Kabupaten Magelang</div>
+                        <div class="timeline-date">Juli 2025</div>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Melakukan akuisisi dan pengolahan data spasial dari sumber primer dan sekunder</li>
+                                <li>Pengukuran batas dusun dengan GNSS dan survei lapangan</li>
+                                <li>Menggali data tematik dan potensi UMKM</li>
+                                <li>Menghasilkan peta skala besar dan StoryMap interaktif (WebGIS)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-title">Magang - BAPPEDA Kabupaten Temanggung</div>
+                        <div class="timeline-subtitle">Bidang Perencanaan Ekonomi, SDA dan Infrastruktur</div>
+                        <div class="timeline-date">Januari 2025 – Februari 2025</div>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Melakukan digitasi 32.852 titik sambungan rumah PDAM pada 15 kecamatan</li>
+                                <li>Menyusun dan memvisualisasikan data dalam bentuk peta tematik</li>
+                                <li>Menggunakan ArcGIS Desktop dalam proses pemetaan dan analisis data spasial</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-title">Koordinator Divisi Medis</div>
+                        <div class="timeline-subtitle">Gadjah Mada Volleyball Competition (GAMA CUP)</div>
+                        <div class="timeline-date">Juni 2025 – Oktober 2025</div>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Mengoordinasikan tim medis dan memastikan kesiapsiagaan selama pertandingan</li>
+                                <li>Berkoordinasi dengan K5L, rumah sakit, UKM, dan divisi lain</li>
+                                <li>Menyusun SOP dan mengadakan pelatihan medis</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education Tab -->
+            <div id="education" class="tab-content">
+                <div class="education-card">
+                    <div class="education-title">Universitas Gadjah Mada</div>
+                    <div class="education-subtitle">D4 Sistem Informasi Geografis</div>
+                    <div class="education-date">2023 – Sekarang</div>
+                </div>
+            </div>
+
+            <!-- Interest Tab -->
+            <div id="interest" class="tab-content">
+                <div class="interest-grid">
+                    <div class="interest-card">
+                        <div class="interest-title">Spatial Mapping</div>
+                        <div class="interest-description">
+                            Passionate about creating accurate and detailed spatial maps for various applications and sectors.
+                        </div>
+                    </div>
+                    <div class="interest-card">
+                        <div class="interest-title">Remote Sensing</div>
+                        <div class="interest-description">
+                            Interested in utilizing remote sensing technology and satellite imagery for environmental analysis.
+                        </div>
+                    </div>
+                    <div class="interest-card">
+                        <div class="interest-title">WebGIS Development</div>
+                        <div class="interest-description">
+                            Creating interactive web-based GIS applications and StoryMaps for better data visualization.
+                        </div>
+                    </div>
+                    <div class="interest-card">
+                        <div class="interest-title">Data Analytics</div>
+                        <div class="interest-description">
+                            Exploring new methods in spatial data analytics and visualization for decision-making support.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        fetch('navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-placeholder').innerHTML = data;
+            });
+
+        function openTab(evt, tabName) {
+            // Hide all tab contents
+            const tabContents = document.getElementsByClassName('tab-content');
+            for (let i = 0; i < tabContents.length; i++) {
+                tabContents[i].classList.remove('active');
+            }
+
+            // Remove active class from all buttons
+            const tabButtons = document.getElementsByClassName('tab-btn');
+            for (let i = 0; i < tabButtons.length; i++) {
+                tabButtons[i].classList.remove('active');
+            }
+
+            // Show current tab and mark button as active
+            document.getElementById(tabName).classList.add('active');
+            evt.currentTarget.classList.add('active');
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
